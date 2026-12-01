@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Feature request
+    url: https://github.com/holsu-browser/holsu/discussions/categories/ideas
+    about: Please share ideas in Discussions, where others can upvote them.
+  - name: Security problem
+    url: https://github.com/holsu-browser/holsu/security/advisories/new
+    about: Please report security issues privately, not as a public issue.
+  - name: Question
+    url: https://github.com/holsu-browser/holsu/discussions/categories/q-a
+    about: Ask how something works in Discussions.

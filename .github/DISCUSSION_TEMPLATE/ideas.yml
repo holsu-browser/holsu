@@ -1,0 +1,31 @@
+title: "[Idea] "
+labels: [idea]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing an idea! Discussions here are **public**: please leave out personal data and private web addresses.
+        Something broken instead? [Report a bug](https://github.com/holsu-browser/holsu/issues/new?template=bug.yml).
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you post
+      options:
+        - label: I searched the existing ideas and nobody has suggested this yet. If someone has, upvote it there instead.
+          required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The situation or problem, in your own words.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+  - type: textarea
+    id: elsewhere
+    attributes:
+      label: Seen it elsewhere?
+      description: Another browser or app that does this well, if any.

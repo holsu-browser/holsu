@@ -1,0 +1,51 @@
+name: Website doesn't work
+description: A site loads, looks or behaves wrong in Holsu.
+title: "[Site] "
+labels: [website]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues here are **public**. Share only the part of the address you're comfortable showing (for example just example.com), never one with a personal link or token.
+  - type: input
+    id: site
+    attributes:
+      label: Website
+      placeholder: example.com
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What's wrong?
+    validations:
+      required: true
+  - type: dropdown
+    id: elsewhere
+    attributes:
+      label: Does it work in another browser?
+      options:
+        - "Yes, in Chrome"
+        - "Yes, in Safari"
+        - "No, it fails there too"
+        - "Didn't try"
+  - type: dropdown
+    id: blocking
+    attributes:
+      label: Does it work with ad and tracker blocking turned off for this site?
+      description: Site controls › Block ads and trackers
+      options:
+        - "Yes"
+        - "No"
+        - "Didn't try"
+  - type: input
+    id: version
+    attributes:
+      label: Holsu version
+      description: Holsu › About Holsu
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Mac and macOS

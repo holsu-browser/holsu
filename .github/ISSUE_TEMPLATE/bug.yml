@@ -1,0 +1,109 @@
+name: Bug report
+description: Something in Holsu doesn't work as expected.
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping make Holsu better!
+
+        > [!IMPORTANT]
+        > - Issues here are **public**: don't include passwords, personal data or private web addresses.
+        > - Please give the issue a descriptive title and search existing issues first.
+        > - Feature ideas go to [Discussions](https://github.com/holsu-browser/holsu/discussions/categories/ideas).
+        > - Security problems go to a [private report](https://github.com/holsu-browser/holsu/security/advisories/new), never here.
+        > - A website that doesn't load or behaves oddly? Use the **Website doesn't work** form instead.
+        > - In Holsu, **Help › Report a Bug…** fills in the version and system for you.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you post
+      options:
+        - label: I searched the existing issues and this isn't one of them.
+          required: true
+        - label: This is a bug, not a feature idea.
+          required: true
+        - label: I left out passwords, personal data and private web addresses.
+          required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where in Holsu?
+      options:
+        - Tabs, pinned tabs or folders
+        - Spaces or profiles
+        - Favorites
+        - Command Bar or search
+        - Peek, Split View or Mini Window
+        - Library, history or archive
+        - Downloads
+        - Extensions
+        - Ad and tracker blocking
+        - Passwords, passkeys or autofill
+        - Sync
+        - Import from another browser
+        - Settings or appearance
+        - Video, audio or streaming sites
+        - Developer tools
+        - Speed, memory or battery
+        - Crash or freeze
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open a new tab
+        2. …
+        3. …
+    validations:
+      required: true
+  - type: dropdown
+    id: how-often
+    attributes:
+      label: How often does it happen?
+      options:
+        - Every time
+        - Sometimes
+        - Once so far
+  - type: dropdown
+    id: extensions
+    attributes:
+      label: Does it still happen with all extensions turned off?
+      description: Settings › Extensions. This tells us whether an extension is involved.
+      options:
+        - "Yes"
+        - "No, it goes away"
+        - I haven't tried
+  - type: input
+    id: version
+    attributes:
+      label: Holsu version
+      description: The exact version from Holsu › About Holsu, not "latest".
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Mac and macOS
+      placeholder: macOS 26.2 · Apple M2
+  - type: textarea
+    id: more
+    attributes:
+      label: Screenshots or anything else
+      description: Screenshots or a screen recording help a lot. If Holsu quit unexpectedly, say so; we may ask for the crash report.

@@ -1,0 +1,8 @@
+# macOS folder metadata
+.DS_Store
+
+# Release files go up as GitHub Release assets, never into the repository
+*.dmg
+*.delta
+*.zip
+appcast.xml
