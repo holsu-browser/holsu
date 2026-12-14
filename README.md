@@ -27,3 +27,9 @@ Holsu is a native Mac browser built around Spaces. This repository is where Hols
 - **What changed?** See [Releases](../../releases), or **Help › What's New**.
 
 Issues and discussions are public, so please leave out passwords, personal data and private web addresses.
+
+## Trademarks
+
+The Holsu name and the Holsu logo are trademarks of the Holsu project. Please don't use them for other products, or in a way that suggests your project or download comes from Holsu or is endorsed by it. You're welcome to use the name to refer to Holsu, for example when writing about it.
+
+Mac, macOS and Apple silicon are trademarks of Apple Inc., registered in the U.S. and other countries. Holsu is not affiliated with Apple.
