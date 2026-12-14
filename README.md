@@ -1,6 +1,10 @@
-# Holsu
+<p align="center">
+  <img src=".github/holsu-icon.png" width="128" height="128" alt="Holsu app icon">
+</p>
 
-Holsu is a native Mac browser built around Spaces. This repository is where Holsu's releases and feedback live.
+<h1 align="center">Holsu</h1>
+
+Holsu is a native Mac browser built around Spaces. This repository is where Holsu's releases and feedback live; the source code isn't public.
 
 > [!IMPORTANT]
 > **Holsu is in beta.** Things may break, change or go missing between versions. Keep your own copies of anything important (bookmarks, passwords) and please [tell us](../../issues/new?template=bug.yml) when something goes wrong.
